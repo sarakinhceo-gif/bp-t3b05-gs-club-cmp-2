@@ -15,26 +15,24 @@
 <meta name="twitter:title" content="강서 클럽 비교 — 상황별 선택 가이드 및 이용 흐름">
 <meta name="twitter:description" content="강서 지역 클럽을 비교하여 목적·시간·인원에 맞는 선택 기준을 제시합니다. 방문 전 확인사항과 조건별 적합성을 빠르게 판단할 수 있는 안내를 제공합니다.">
 <meta name="twitter:image" content="https://gangseo-review-tip.mapo-room-guide.xyz/og-image.jpg">
-<meta name="bpaas-design-system" content="editorial-apple">
-<meta name="bpaas-design-theme" content="kr-mono-chrome">
 <style>
 :root{
-  --primary:#111111;
-  --secondary:#ffffff;
-  --accent:#2563eb;
-  --font-sans:"Inter",system-ui,sans-serif;
+ --primary:#111111;
+ --secondary:#ffffff;
+ --accent:#2563eb;
+ --font-sans:"Inter",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
 body{
-  font-family:var(--font-sans);
-  color:var(--primary);
-  background:var(--secondary);
-  line-height:1.6;
+ font-family:var(--font-sans);
+ color:var(--primary);
+ background:var(--secondary);
+ line-height:1.6;
 }
 header{
-  position:sticky;top:0;z-index:1000;background:rgba(255,255,255,0.8);
-  backdrop-filter:blur(8px);
-  border-bottom:1px solid #e0e0e0;
+ position:sticky;top:0;z-index:1000;background:rgba(255,255,255,0.8);
+ backdrop-filter:blur(8px);
+ border-bottom:1px solid #e0e0e0;
 }
 nav{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;}
 nav .r-ico-eyka{font-size:1.4rem;font-weight:600;}
@@ -44,17 +42,17 @@ nav a:hover{color:var(--accent);}
 nav .q-box-w9da{display:none;flex-direction:column;gap:4px;cursor:pointer;}
 nav .q-box-w9da span{width:24px;height:2px;background:var(--primary);}
 @media (max-width:768px){
-  nav ul{display:none;flex-direction:column;background:var(--secondary);position:absolute;top:56px;right:24px;width:200px;padding:12px;border:1px solid #e0e0e0;box-shadow:0 4px 8px rgba(0,0,0,0.05);}
-  nav ul.active{display:flex;}
-  nav .q-box-w9da{display:flex;}
+ nav ul{display:none;flex-direction:column;background:var(--secondary);position:absolute;top:56px;right:24px;width:200px;padding:12px;border:1px solid #e0e0e0;box-shadow:0 4px 8px rgba(0,0,0,0.05);}
+ nav ul.active{display:flex;}
+ nav .q-box-w9da{display:flex;}
 }
 .hero{
-  text-align:center;padding:80px 24px;background:#f9f5f0;
+ text-align:center;padding:80px 24px;background:#f9f5f0;
 }
 .hero h1{
-  font-size:2.4rem;background:linear-gradient(90deg,var(--accent),#000);
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-  margin-bottom:16px;
+ font-size:2.4rem;background:linear-gradient(90deg,var(--accent),#000);
+ -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ margin-bottom:16px;
 }
 .hero p{font-size:1rem;color:#555;max-width:720px;margin:auto;}
 section{max-width:1050px;margin:auto;padding:48px 24px;}
@@ -62,224 +60,224 @@ section + section{border-top:1px solid #e0e0e0;}
 .v-grid-lm3u{display:block;width:100%;height:80px;overflow:hidden;margin:-1px 0;}
 .v-grid-lm3u svg{width:100%;height:100%;}
 .m-grid-7awh{
-  background:#fff;
-  border:1px solid #e5e5e5;
-  border-radius:8px;
-  box-shadow:0 4px 20px rgba(0,0,0,0.015);
-  padding:20px;
-  transition:transform .2s,box-shadow .2s;
+ background:#fff;
+ border:1px solid #e5e5e5;
+ border-radius:8px;
+ box-shadow:0 4px 20px rgba(0,0,0,0.015);
+ padding:20px;
+ transition:transform .2s,box-shadow .2s;
 }
 .m-grid-7awh:hover{
-  transform:translateY(-4px);
-  box-shadow:0 8px 24px rgba(0,0,0,0.04);
+ transform:translateY(-4px);
+ box-shadow:0 8px 24px rgba(0,0,0,0.04);
 }
 .grid-2col{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;
 }
 button{
-  background:var(--accent);
-  color:#fff;
-  border:none;
-  border-radius:12px;
-  padding:12px 24px;
-  cursor:pointer;
-  font-weight:600;
-  transition:background .2s;
+ background:var(--accent);
+ color:#fff;
+ border:none;
+ border-radius:12px;
+ padding:12px 24px;
+ cursor:pointer;
+ font-weight:600;
+ transition:background .2s;
 }
 button:hover{background:#1e4bb8;}
 footer{
-  background:#111;
-  color:#fff;
-  text-align:center;padding:24px;
-  font-size:0.9rem;
+ background:#111;
+ color:#fff;
+ text-align:center;padding:24px;
+ font-size:0.9rem;
 }
 .k-foot-ekub{
-  background:#f2f2f2;
-  padding:20px;
-  border-left:4px solid var(--accent);
-  margin-bottom:32px;
+ background:#f2f2f2;
+ padding:20px;
+ border-left:4px solid var(--accent);
+ margin-bottom:32px;
 }
 </style>
 <script>
 document.addEventListener('DOMContentLoaded',function(){
-  const burger=document.querySelector('.q-box-w9da');
-  const menu=document.querySelector('nav ul');
-  burger.addEventListener('click',()=>menu.classList.toggle('active'));
+ const burger=document.querySelector('.q-box-w9da');
+ const menu=document.querySelector('nav ul');
+ burger.addEventListener('click',()=>menu.classList.toggle('active'));
 });
 </script>
 </head>
 <body>
 <!-- abc123 -->
 <header>
-  <nav>
-    <div class="r-ico-eyka">강서 클럽 비교</div>
-    <ul>
-      <li><a href="#criteria">선택 기준</a></li>
-      <li><a href="#checklist">이용 전 확인사항</a></li>
-      <li><a href="#fit">조건별 적합성</a></li>
-      <li><a href="#faq">FAQ</a></li>
-    </ul>
-    <div class="q-box-w9da">
-      <span></span><span></span><span></span>
-    </div>
-  </nav>
+ <nav>
+ <div class="r-ico-eyka">강서 클럽 비교</div>
+ <ul>
+ <li><a href="#criteria">선택 기준</a></li>
+ <li><a href="#checklist">이용 전 확인사항</a></li>
+ <li><a href="#fit">조건별 적합성</a></li>
+ <li><a href="#faq">FAQ</a></li>
+ </ul>
+ <div class="q-box-w9da">
+ <span></span><span></span><span></span>
+ </div>
+ </nav>
 </header>
 
 <div class="m-card-rc69-4f7g2h1k">
-  <section class="hero">
-    <h1>강서 클럽을 선택하는 순간</h1>
-    <p>강서 지역은 다양한 클럽이 모여 있습니다. 어느 클럽이 나에게 맞는지 빠르게 판단하려면, 모이는 지점, 인원 규모, 방문 목적을 기준으로 비교하는 것이 핵심입니다.</p>
-    <button class="v-wrap-zd6x">자세히 보기</button>
-  </section>
+ <section class="hero">
+ <h1>강서 클럽을 선택하는 순간</h1>
+ <p>강서 지역은 다양한 클럽이 모여 있습니다. 어느 클럽이 나에게 맞는지 빠르게 판단하려면, 모이는 지점, 인원 규모, 방문 목적을 기준으로 비교하는 것이 핵심입니다.</p>
+ <button class="v-wrap-zd6x">자세히 보기</button>
+ </section>
 </div>
 
 <section id="criteria">
-  <div class="v-grid-lm3u">
-    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#f9f5f0" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
-  </div>
-  <h2>선택 기준</h2>
-  <p>클럽을 선택할 때 가장 먼저 고민하는 요소는 ‘모이는 지점’입니다. 강서에는 도심형과 교외형 클럽이 공존합니다. 도심형은 접근성이 뛰어나지만 인파가 많을 수 있고, 교외형은 조용하지만 이동 시간이 늘어날 수 있습니다.</p>
-  <p>다음으로 고려해야 할 점은 ‘인원 규모’와 ‘활동 목적’입니다. 대규모 파티를 원한다면 넓은 공간과 음향 설비가 좋은 클럽을, 소규모 네트워킹을 원한다면 아담한 라운지형 클럽을 선택하는 것이 효율적입니다.</p>
-  <div class="grid-2col">
-    <article class="m-grid-7awh">
-      <h3>도심형 클럽</h3>
-      <ul>
-        <li>교통이 편리</li>
-        <li>다양한 이벤트</li>
-        <li>혼잡 가능성</li>
-      </ul>
-    </article>
-    <article class="m-grid-7awh">
-      <h3>교외형 클럽</h3>
-      <ul>
-        <li>조용한 분위기</li>
-        <li>넓은 실내</li>
-        <li>교통 시간 필요</li>
-      </ul>
-    </article>
-  </div>
+ <div class="v-grid-lm3u">
+ <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#f9f5f0" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
+ </div>
+ <h2>선택 기준</h2>
+ <p>클럽을 선택할 때 가장 먼저 고민하는 요소는 ‘모이는 지점’입니다. 강서에는 도심형과 교외형 클럽이 공존합니다. 도심형은 접근성이 뛰어나지만 인파가 많을 수 있고, 교외형은 조용하지만 이동 시간이 늘어날 수 있습니다.</p>
+ <p>다음으로 고려해야 할 점은 ‘인원 규모’와 ‘활동 목적’입니다. 대규모 파티를 원한다면 넓은 공간과 음향 설비가 좋은 클럽을, 소규모 네트워킹을 원한다면 아담한 라운지형 클럽을 선택하는 것이 효율적입니다.</p>
+ <div class="grid-2col">
+ <article class="m-grid-7awh">
+ <h3>도심형 클럽</h3>
+ <ul>
+ <li>교통이 편리</li>
+ <li>다양한 이벤트</li>
+ <li>혼잡 가능성</li>
+ </ul>
+ </article>
+ <article class="m-grid-7awh">
+ <h3>교외형 클럽</h3>
+ <ul>
+ <li>조용한 분위기</li>
+ <li>넓은 실내</li>
+ <li>교통 시간 필요</li>
+ </ul>
+ </article>
+ </div>
 </section>
 
 <section id="checklist">
-  <div class="v-grid-lm3u">
-    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#fff0e6" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
-  </div>
-  <h2>이용 전 확인사항</h2>
-  <p>클럽 방문 전 반드시 확인해야 할 항목을 표 형태로 정리했습니다. 조건에 따라 체크리스트를 활용해 사전에 준비하면, 현장에서 불필요한 고민을 줄일 수 있습니다.</p>
-  <table class="m-grid-7awh" style="width:100%;border-collapse:collapse;">
-    <thead style="background:#f7f7f7;">
-      <tr><th style="padding:8px;text-align:left;">항목</th><th style="padding:8px;text-align:left;">점검 내용</th></tr>
-    </thead>
-    <tbody>
-      <tr><td style="border-top:1px solid #e0e0e0;padding:8px;">입장료·예약</td><td style="border-top:1px solid #e0e0e0;padding:8px;">사전 예약 여부와 비용을 확인</td></tr>
-      <tr><td style="border-top:1px solid #e0e0e0;padding:8px;">주차·교통</td><td style="border-top:1px solid #e0e0e0;padding:8px;">주차 가능 여부와 대중교통 접근성을 점검</td></tr>
-      <tr><td style="border-top:1px solid #e0e0e0;padding:8px;">음악·분위기</td><td style="border-top:1px solid #e0e0e0;padding:8px;">음악 장르와 조명 분위기가 목적에 맞는지 확인</td></tr>
-    </tbody>
-  </table>
-  <p>특히 인원에 따라 좌석 배치가 달라질 수 있으니, 사전 문의 시 인원 수를 명시하면 맞춤형 서비스를 받을 수 있습니다.</p>
+ <div class="v-grid-lm3u">
+ <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#fff0e6" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
+ </div>
+ <h2>이용 전 확인사항</h2>
+ <p>클럽 방문 전 반드시 확인해야 할 항목을 표 형태로 정리했습니다. 조건에 따라 체크리스트를 활용해 사전에 준비하면, 현장에서 불필요한 고민을 줄일 수 있습니다.</p>
+ <table class="m-grid-7awh" style="width:100%;border-collapse:collapse;">
+ <thead style="background:#f7f7f7;">
+ <tr><th style="padding:8px;text-align:left;">항목</th><th style="padding:8px;text-align:left;">점검 내용</th></tr>
+ </thead>
+ <tbody>
+ <tr><td style="border-top:1px solid #e0e0e0;padding:8px;">입장료·예약</td><td style="border-top:1px solid #e0e0e0;padding:8px;">사전 예약 여부와 비용을 확인</td></tr>
+ <tr><td style="border-top:1px solid #e0e0e0;padding:8px;">주차·교통</td><td style="border-top:1px solid #e0e0e0;padding:8px;">주차 가능 여부와 대중교통 접근성을 점검</td></tr>
+ <tr><td style="border-top:1px solid #e0e0e0;padding:8px;">음악·분위기</td><td style="border-top:1px solid #e0e0e0;padding:8px;">음악 장르와 조명 분위기가 목적에 맞는지 확인</td></tr>
+ </tbody>
+ </table>
+ <p>특히 인원에 따라 좌석 배치가 달라질 수 있으니, 사전 문의 시 인원 수를 명시하면 맞춤형 서비스를 받을 수 있습니다.</p>
 </section>
 
 <section id="fit">
-  <div class="v-grid-lm3u">
-    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#e6f7ff" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
-  </div>
-  <h2>조건별 적합성</h2>
-  <p>다양한 상황별로 어떤 클럽이 적합한지 비교표를 제공합니다. ‘시간대’, ‘목적’, ‘인원’ 별로 체크하면 빠르게 판단할 수 있습니다.</p>
-  <div class="grid-2col">
-    <aside class="t-list-5ysj-x9k3"></aside>
-    <article class="m-grid-7awh">
-      <h3>시간대별 추천</h3>
-      <ul>
-        <li>저녁 18~20시: 비즈니스 네트워킹 – 조용한 라운지</li>
-        <li>밤 21시 이후: 파티·댄스 – 대형 무대와 조명</li>
-        <li>주말 오후: 가족·친구 모임 – 다목적 실내</li>
-      </ul>
-    </article>
-    <article class="m-grid-7awh">
-      <h3>목적별 추천</h3>
-      <ul>
-        <li>공연·이벤트 – 사운드 시스템 완비 클럽</li>
-        <li>소규모 회의 – 프라이빗 룸 제공</li>
-        <li>친목·소셜 – 바 카운터와 좌석 배치</li>
-      </ul>
-    </article>
-  </div>
-  <p>예를 들어, 30명 정도의 스타트업 팀이 저녁 회식을 계획한다면 교외형 라운지형 클럽을, 50명 규모의 파티가 필요하면 도심형 대형 클럽을 선택하는 것이 이동 시간과 분위기 모두를 최적화합니다.</p>
+ <div class="v-grid-lm3u">
+ <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#e6f7ff" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
+ </div>
+ <h2>조건별 적합성</h2>
+ <p>다양한 상황별로 어떤 클럽이 적합한지 비교표를 제공합니다. ‘시간대’, ‘목적’, ‘인원’ 별로 체크하면 빠르게 판단할 수 있습니다.</p>
+ <div class="grid-2col">
+ <aside class="t-list-5ysj-x9k3"></aside>
+ <article class="m-grid-7awh">
+ <h3>시간대별 추천</h3>
+ <ul>
+ <li>저녁 18~20시: 비즈니스 네트워킹 – 조용한 라운지</li>
+ <li>밤 21시 이후: 파티·댄스 – 대형 무대와 조명</li>
+ <li>주말 오후: 가족·친구 모임 – 다목적 실내</li>
+ </ul>
+ </article>
+ <article class="m-grid-7awh">
+ <h3>목적별 추천</h3>
+ <ul>
+ <li>공연·이벤트 – 사운드 시스템 완비 클럽</li>
+ <li>소규모 회의 – 프라이빗 룸 제공</li>
+ <li>친목·소셜 – 바 카운터와 좌석 배치</li>
+ </ul>
+ </article>
+ </div>
+ <p>예를 들어, 30명 정도의 스타트업 팀이 저녁 회식을 계획한다면 교외형 라운지형 클럽을, 50명 규모의 파티가 필요하면 도심형 대형 클럽을 선택하는 것이 이동 시간과 분위기 모두를 최적화합니다.</p>
 </section>
 
 <section id="faq">
-  <div class="v-grid-lm3u">
-    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#f0e6ff" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
-  </div>
-  <h2>자주 묻는 질문</h2>
-  <article class="m-grid-7awh">
-    <h3>Q1. 강서에서 클럽을 예약하려면 얼마나 미리 해야 하나요?</h3>
-    <p>A. 행사 규모와 클럽 종류에 따라 다르지만, 일반적으로 2주 전 예약을 권장합니다. 큰 규모일수록 일찍 예약해야 좌석 확보가 용이합니다.</p>
-  </article>
-  <article class="m-grid-7awh">
-    <h3>Q2. 교통편이 불편한 클럽도 괜찮은가요?</h3>
-    <p>A. 교외형 클럽은 조용한 분위기가 장점이지만, 대중교통 이용 시 소요 시간을 고려해 이동 계획에 충분히 반영하는 것이 좋습니다.</p>
-  </article>
-  <article class="m-grid-7awh">
-    <h3>Q3. 클럽 내에서 촬영이 가능한가요?</h3>
-    <p>A. 대부분의 클럽은 사전 협의 시 촬영을 허용합니다. 다만, 라이브 공연이나 무대 조명 사용 시 제한이 있을 수 있으니 사전에 문의하세요.</p>
-  </article>
+ <div class="v-grid-lm3u">
+ <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#f0e6ff" d="M0,30 C360,80 1080,0 1440,30 L1440,80 L0,80 Z"></path></svg>
+ </div>
+ <h2>자주 묻는 질문</h2>
+ <article class="m-grid-7awh">
+ <h3>Q1. 강서에서 클럽을 예약하려면 얼마나 미리 해야 하나요?</h3>
+ <p>A. 행사 규모와 클럽 종류에 따라 다르지만, 일반적으로 2주 전 예약을 권장합니다. 큰 규모일수록 일찍 예약해야 좌석 확보가 용이합니다.</p>
+ </article>
+ <article class="m-grid-7awh">
+ <h3>Q2. 교통편이 불편한 클럽도 괜찮은가요?</h3>
+ <p>A. 교외형 클럽은 조용한 분위기가 장점이지만, 대중교통 이용 시 소요 시간을 고려해 이동 계획에 충분히 반영하는 것이 좋습니다.</p>
+ </article>
+ <article class="m-grid-7awh">
+ <h3>Q3. 클럽 내에서 촬영이 가능한가요?</h3>
+ <p>A. 대부분의 클럽은 사전 협의 시 촬영을 허용합니다. 다만, 라이브 공연이나 무대 조명 사용 시 제한이 있을 수 있으니 사전에 문의하세요.</p>
+ </article>
 </section>
 
 <aside class="q-ico-8tx0-q2w1"></aside>
 <article style="display:none;"></article>
 
 <footer>
-  <div class="k-foot-ekub">
-    <strong>김도현</strong> – 강서 지역 클럽 정보를 5년간 정리해온 로컬 가이드. 현장 경험을 바탕으로 객관적인 비교와 실용적인 팁을 제공합니다.
-  </div>
-  <p>© 2026 강서 클럽 비교. All rights reserved.</p>
+ <div class="k-foot-ekub">
+ <strong>김도현</strong> – 강서 지역 클럽 정보를 5년간 정리해온 로컬 가이드. 현장 경험을 바탕으로 객관적인 비교와 실용적인 팁을 제공합니다.
+ </div>
+ <p>© 2026 강서 클럽 비교. All rights reserved.</p>
 </footer>
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"LocalBusiness",
-  "name":"강서 클럽 비교",
-  "url":"https://gangseo-review-tip.mapo-room-guide.xyz/",
-  "description":"강서 지역 클럽을 비교하고 상황별 선택 기준을 제공하는 로컬 가이드 페이지.",
-  "author":{
-    "@type":"Person",
-    "name":"김도현",
-    "description":"강서 지역 클럽 정보를 5년간 정리해온 로컬 가이드."
-  }
+ "@context":"https://schema.org",
+ "@type":"LocalBusiness",
+ "name":"강서 클럽 비교",
+ "url":"https://gangseo-review-tip.mapo-room-guide.xyz/",
+ "description":"강서 지역 클럽을 비교하고 상황별 선택 기준을 제공하는 로컬 가이드 페이지.",
+ "author":{
+ "@type":"Person",
+ "name":"김도현",
+ "description":"강서 지역 클럽 정보를 5년간 정리해온 로컬 가이드."
+ }
 }
 </script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"FAQPage",
-  "mainEntity":[
-    {
-      "@type":"Question",
-      "name":"강서에서 클럽을 예약하려면 얼마나 미리 해야 하나요?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"행사 규모와 클럽 종류에 따라 다르지만, 일반적으로 2주 전 예약을 권장합니다. 큰 규모일수록 일찍 예약해야 좌석 확보가 용이합니다."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"교통편이 불편한 클럽도 괜찮은가요?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"교외형 클럽은 조용한 분위기가 장점이지만, 대중교통 이용 시 소요 시간을 고려해 이동 계획에 충분히 반영하는 것이 좋습니다."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"클럽 내에서 촬영이 가능한가요?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"대부분의 클럽은 사전 협의 시 촬영을 허용합니다. 다만, 라이브 공연이나 무대 조명 사용 시 제한이 있을 수 있으니 사전에 문의하세요."
-      }
-    }
-  ]
+ "@context":"https://schema.org",
+ "@type":"FAQPage",
+ "mainEntity":[
+ {
+ "@type":"Question",
+ "name":"강서에서 클럽을 예약하려면 얼마나 미리 해야 하나요?",
+ "acceptedAnswer":{
+ "@type":"Answer",
+ "text":"행사 규모와 클럽 종류에 따라 다르지만, 일반적으로 2주 전 예약을 권장합니다. 큰 규모일수록 일찍 예약해야 좌석 확보가 용이합니다."
+ }
+ },
+ {
+ "@type":"Question",
+ "name":"교통편이 불편한 클럽도 괜찮은가요?",
+ "acceptedAnswer":{
+ "@type":"Answer",
+ "text":"교외형 클럽은 조용한 분위기가 장점이지만, 대중교통 이용 시 소요 시간을 고려해 이동 계획에 충분히 반영하는 것이 좋습니다."
+ }
+ },
+ {
+ "@type":"Question",
+ "name":"클럽 내에서 촬영이 가능한가요?",
+ "acceptedAnswer":{
+ "@type":"Answer",
+ "text":"대부분의 클럽은 사전 협의 시 촬영을 허용합니다. 다만, 라이브 공연이나 무대 조명 사용 시 제한이 있을 수 있으니 사전에 문의하세요."
+ }
+ }
+ ]
 }
 </script>
 <!-- xyz789 -->
